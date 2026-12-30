@@ -673,3 +673,8 @@ footer small{font-size:13px}
   .prava{grid-template-columns:1fr}
 }
 @media print{.obsah{display:none}.pravni .wrap{display:block}}
+
+/* Dvě ceny u jedné služby = dva štítky vedle sebe */
+.ceny{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ceny>span,.viz-sluzba .ceny>span{margin-top:0;white-space:nowrap}
+.viz-sluzba .ceny{margin-top:8px}

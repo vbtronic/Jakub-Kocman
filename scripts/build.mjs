@@ -116,11 +116,23 @@ if (neznameIkony.length) {
     `K dispozici: ${Object.keys(IKONY).join(', ')}`);
 }
 
+/**
+ * Štítek s cenou. Když jsou v jednom políčku dvě ceny ("STK od 3500 Kč
+ * a pneuservis od 500 Kč"), udělá z nich dva štítky — v jednom se text lámal
+ * a "Kč" zůstávalo samo na druhém řádku.
+ */
+function cenovka(cena, trida) {
+  const casti = String(cena ?? '').split(/\s+a\s+/);
+  const stitek = t => `<span class="${trida}">${esc(t)}</span>`;
+  if (casti.length < 2 || !casti.every(c => /\d/.test(c) && /Kč/.test(c))) return stitek(cena);
+  return `<div class="ceny">${casti.map(c => stitek(c[0].toUpperCase() + c.slice(1))).join('')}</div>`;
+}
+
 const karta = s => `      <div class="card">
         <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${IKONY[s.ikona] || IKONY.blesk}</svg></div>
         <h3>${esc(s.nadpis)}</h3>
         <p>${esc(s.popis)}</p>
-        <span class="price">${esc(s.cena)}</span>
+        ${cenovka(s.cena, 'price')}
       </div>`;
 
 const karty = sluzby.map(karta).join('\n');
@@ -226,7 +238,7 @@ const sluzbyNaVizitku = sluzby.map(s => `        <div class="viz-sluzba">
           <div>
             <h3>${esc(s.nadpis)}</h3>
             <p>${esc(s.popis)}</p>
-            <span class="viz-cena">${esc(s.cena)}</span>
+            ${cenovka(s.cena, 'viz-cena')}
           </div>
         </div>`).join('\n');
 
