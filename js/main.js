@@ -9,7 +9,7 @@ burger.addEventListener('click', () => toggle(!document.body.classList.contains(
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggle(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') toggle(false); });
 
-// lightbox
+// lightbox (na stránce bez fotek, třeba ochrana-udaju.html, není)
 const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'),
       lbCount = document.getElementById('lbCount'), lbCap = document.getElementById('lbCap');
 let shots = [], idx = 0;
@@ -35,12 +35,12 @@ document.addEventListener('click', e => {
   show(shots.indexOf(shot));
 });
 const closeLb = () => { lb.classList.remove('open'); lbImg.src = ''; };
-document.getElementById('lbClose').addEventListener('click', closeLb);
-lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-document.getElementById('lbPrev').addEventListener('click', () => show(idx - 1));
-document.getElementById('lbNext').addEventListener('click', () => show(idx + 1));
+document.getElementById('lbClose')?.addEventListener('click', closeLb);
+lb?.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+document.getElementById('lbPrev')?.addEventListener('click', () => show(idx - 1));
+document.getElementById('lbNext')?.addEventListener('click', () => show(idx + 1));
 document.addEventListener('keydown', e => {
-  if (!lb.classList.contains('open')) return;
+  if (!lb?.classList.contains('open')) return;
   if (e.key === 'Escape') closeLb();
   if (e.key === 'ArrowLeft') show(idx - 1);
   if (e.key === 'ArrowRight') show(idx + 1);

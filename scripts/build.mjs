@@ -244,6 +244,11 @@ galerie = nahradPocet(galerie);
 galerie = oznacVerze(galerie);
 fs.writeFileSync(path.join(ROOT, 'galerie.html'), galerie);
 
+// ------------------------------------------------------- ochrana údajů
+// Text je psaný ručně, tady se jen obnoví verze stylů a skriptů.
+const cestaUdaje = path.join(ROOT, 'ochrana-udaju.html');
+fs.writeFileSync(cestaUdaje, oznacVerze(fs.readFileSync(cestaUdaje, 'utf8')));
+
 // ---------------------------------------------------------------- sitemap
 const DNES = new Date().toISOString().slice(0, 10);
 const obrazky = fotky.map((f, i) => `    <image:image>
