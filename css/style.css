@@ -623,11 +623,53 @@ section{padding:104px 0}
 }
 
 /* ---------- OCHRANA OSOBNÍCH ÚDAJŮ ---------- */
-.pravni{padding:56px 0 88px}
-.pravni .wrap{max-width:808px}
-.pravni h2{font-size:23px;margin:38px 0 10px}
-.pravni h2:first-of-type{margin-top:24px}
-.pravni p,.pravni li{font-size:16.5px;line-height:1.7;margin-bottom:12px}
-.pravni ul{padding-left:22px}
-.pravni-datum{color:var(--slate)}
-.pravni a,.politics a{color:var(--green-700);text-decoration:underline;text-underline-offset:3px}
+.p-krat{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:22px}
+.p-krat li{
+  font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+}
+.p-krat li::before{content:"✓";margin-right:8px;color:#7fd6a5}
+.pravni{padding:56px 0 88px;background:var(--bg)}
+.pravni .wrap{display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px;align-items:start}
+.obsah{position:sticky;top:100px;display:flex;flex-direction:column;font-size:15px}
+.obsah b{margin-bottom:8px}
+.obsah a{padding:8px 0 8px 14px;border-left:2px solid var(--line);color:var(--slate);transition:.2s}
+.obsah a:hover{color:var(--green-700);border-color:var(--green-500)}
+.obsah small{margin-top:18px;color:var(--slate);font-size:13px}
+.p-bloky{display:grid;gap:22px}
+.p-blok{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:32px 34px;box-shadow:var(--stin-1);scroll-margin-top:92px;
+}
+.p-blok h2{display:flex;align-items:center;gap:14px;font-size:23px;margin-bottom:18px}
+.p-ico{
+  width:42px;height:42px;flex:none;border-radius:11px;background:var(--green-50);
+  color:var(--green-700);display:grid;place-items:center;
+}
+.p-blok p,.p-blok li,.p-blok dd{font-size:16px;line-height:1.65}
+.p-blok p+p,.p-blok .udaj+p{margin-top:12px}
+.p-blok dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:7px 0}
+.p-blok dt{font-size:14px;line-height:1.9;font-weight:600;color:var(--slate)}
+.kdo>div+div{border-top:1px solid var(--line)}
+.udaj{background:var(--bg);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px}
+.udaj h3{font-size:17px;margin-bottom:6px}
+.p-pozn{margin-top:18px;background:var(--green-50);border-radius:var(--radius);padding:16px 20px}
+.prava{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;list-style:none;margin:12px 0 16px}
+.prava li{padding-left:26px;position:relative}
+.prava li::before{content:"✓";position:absolute;left:0;color:var(--green-600);font-weight:700}
+.p-blok a,.politics a{color:var(--green-700);text-decoration:underline;text-underline-offset:3px}
+.p-blok a[href^="mailto"]{white-space:nowrap}
+footer small{font-size:13px}
+@media(max-width:900px){
+  .pravni{padding:32px 0 64px}
+  .pravni .wrap{grid-template-columns:minmax(0,1fr);gap:24px}
+  .obsah{position:static}
+}
+@media(max-width:560px){
+  .p-blok{padding:24px 20px}
+  .p-blok h2{font-size:20px}
+  .p-blok dl>div{grid-template-columns:1fr;gap:0}
+  .udaj{padding:16px}
+  .prava{grid-template-columns:1fr}
+}
+@media print{.obsah{display:none}.pravni .wrap{display:block}}

@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0f3d27">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=474e46d7">
+<link rel="stylesheet" href="css/style.css?v=5cdaa002">
 </head>
 <body>
 
@@ -57,43 +57,94 @@
     </div>
     <div class="eyebrow">Právní informace</div>
     <h1>Ochrana osobních údajů</h1>
-    <p>Krátce: web nemá formuláře, cookies ani sledování. Pracuji jen s tím, co mi sami napíšete nebo řeknete.</p>
+    <p>Pracuji jen s tím, co mi sami napíšete nebo řeknete.</p>
+    <ul class="p-krat"><li>Žádné formuláře</li><li>Žádné cookies</li><li>Žádné sledování</li></ul>
   </div>
 </div>
 
 <main class="pravni">
   <div class="wrap">
-    <p class="pravni-datum">Naposledy aktualizováno <time datetime="2026-12-30">30. prosince 2026</time></p>
+    <nav class="obsah" aria-label="Obsah stránky">
+      <b>Na této stránce</b>
+      <a href="#kdo">Kdo za to odpovídá</a>
+      <a href="#udaje">Jaké údaje mám a proč</a>
+      <a href="#dalsi">Kdo další je vidí</a>
+      <a href="#cookies">Cookies a odkazy jinam</a>
+      <a href="#prava">Vaše práva</a>
+      <small>Naposledy aktualizováno <time datetime="2026-12-30">30. prosince 2026</time></small>
+    </nav>
 
-    <h2>1. Kdo za to odpovídá</h2>
-    <p>Jakub Kocman – KM-Elektro, Hoštka, <a href="mailto:km-elektro@email.cz">km-elektro@email.cz</a>, <a href="tel:+420739108099">739 108 099</a>.</p>
+    <div class="p-bloky">
+      <div class="p-blok" id="kdo">
+        <h2><span class="p-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Kdo za to odpovídá</h2>
+        <dl class="kdo">
+          <div><dt>Jméno</dt><dd>Jakub Kocman – KM-Elektro</dd></div>
+          <div><dt>IČO</dt><dd>23132345, zapsán v živnostenském rejstříku</dd></div>
+          <div><dt>Sídlo</dt><dd>Malá strana 295, 411 72 Hoštka</dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:km-elektro@email.cz">km-elektro@email.cz</a></dd></div>
+          <div><dt>Telefon</dt><dd><a href="tel:+420739108099">739 108 099</a></dd></div>
+        </dl>
+        <p class="p-pozn"><strong>Kontakt pro úřady:</strong> stejný e-mail <a href="mailto:km-elektro@email.cz">km-elektro@email.cz</a>, česky. Na tuhle adresu můžou psát úřady i kdokoli, kdo chce na webu něco nahlásit.</p>
+      </div>
 
-    <h2>2. Jaké údaje mám a proč</h2>
-    <ul>
-      <li><strong>Když mi napíšete nebo zavoláte</strong> — váš e-mail nebo telefon, jméno a to, co mi sdělíte, třeba adresu zakázky nebo fotky. Potřebuji to, abych vám odpověděl a připravil nabídku (čl. 6 odst. 1 písm. b) a f) GDPR). Nechávám si to, dokud to poptávka nebo zakázka potřebuje.</li>
-      <li><strong>Když pro vás pracuji</strong> — údaje potřebné k zakázce a k vyúčtování (smlouva, písm. b)). Účetní a daňové doklady uchovávám tak dlouho, jak mi ukládá zákon (písm. c)).</li>
-      <li><strong>Když si web jen prohlížíte</strong> — web běží na službě GitHub Pages, která si kvůli zabezpečení zapisuje IP adresu návštěvníků (oprávněný zájem, písm. f)). Já ten záznam nevidím.</li>
-    </ul>
-    <p>Žádné údaje mi dávat nemusíte. Bez kontaktu vám ale nemůžu odpovědět a bez údajů k zakázce ji nemůžu udělat.</p>
-    <p>Nic neprodávám, neposílám reklamní e-maily a nikoho neposuzuji automaticky.</p>
+      <div class="p-blok" id="udaje">
+        <h2><span class="p-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>Jaké údaje mám a proč</h2>
+        <div class="udaj">
+          <h3>Když mi napíšete nebo zavoláte</h3>
+          <dl>
+            <div><dt>Co</dt><dd>Váš e-mail nebo telefon, jméno a to, co mi sdělíte, třeba adresu zakázky nebo fotky.</dd></div>
+            <div><dt>Proč</dt><dd>Abych vám odpověděl a připravil nabídku (čl. 6 odst. 1 písm. b) a f) GDPR).</dd></div>
+            <div><dt>Jak dlouho</dt><dd>Dokud to poptávka nebo zakázka potřebuje.</dd></div>
+          </dl>
+        </div>
+        <div class="udaj">
+          <h3>Když pro vás pracuji</h3>
+          <dl>
+            <div><dt>Co</dt><dd>Údaje potřebné k zakázce a k vyúčtování.</dd></div>
+            <div><dt>Proč</dt><dd>Kvůli smlouvě (písm. b)) a daňovým předpisům (písm. c)).</dd></div>
+            <div><dt>Jak dlouho</dt><dd>Doklady k daním nejméně 3 roky od konce lhůty pro podání daňového přiznání za daný rok. Když se lhůta podle daňového řádu prodlouží, třeba kvůli kontrole, nejdéle 10 let (§ 148).</dd></div>
+          </dl>
+        </div>
+        <div class="udaj">
+          <h3>Když si web jen prohlížíte</h3>
+          <dl>
+            <div><dt>Co</dt><dd>Vaši IP adresu. Zapisuje ji služba GitHub Pages, na které web běží. Já ten záznam nevidím.</dd></div>
+            <div><dt>Proč</dt><dd>Kvůli zabezpečení (oprávněný zájem, písm. f)).</dd></div>
+            <div><dt>Jak dlouho</dt><dd>Určuje GitHub podle svých pravidel.</dd></div>
+          </dl>
+        </div>
+        <p>Žádné údaje mi dávat nemusíte. Bez kontaktu vám ale nemůžu odpovědět a bez údajů k zakázce ji nemůžu udělat.</p>
+        <p>Nic neprodávám, neposílám reklamní e-maily a nikoho neposuzuji automaticky.</p>
+      </div>
 
-    <h2>3. Kdo další je vidí</h2>
-    <p>E-maily ukládá <strong>Seznam.cz</strong>, u kterého mám schránku. Web provozuje <strong>GitHub</strong> (USA). Ten je v <a href="https://www.dataprivacyframework.gov" target="_blank" rel="noopener">Rámci EU–USA pro ochranu údajů</a>, který Evropská komise uznala za dostatečný. Úřadům údaje předám, jen když mi to ukládá zákon.</p>
+      <div class="p-blok" id="dalsi">
+        <h2><span class="p-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>Kdo další je vidí</h2>
+        <p>E-maily ukládá <strong>Seznam.cz</strong>, u kterého mám schránku. Web provozuje <strong>GitHub</strong> (USA). Ten je v <a href="https://www.dataprivacyframework.gov" target="_blank" rel="noopener">Rámci EU–USA pro ochranu údajů</a>, který Evropská komise uznala za dostatečný. Úřadům údaje předám, jen když mi to ukládá zákon.</p>
+      </div>
 
-    <h2>4. Cookies a odkazy jinam</h2>
-    <p>Web nenastavuje žádné cookies a nemá analytiku ani reklamu, proto tu není žádná lišta k odklikání. Nic se nenačítá z jiných serverů, ani písmo.</p>
-    <p>Odkazy na Facebook, Instagram, LinkedIn a Google jsou obyčejné odkazy. Ty služby se o vás dozví, až když na ně kliknete, a řídí se vlastními pravidly.</p>
+      <div class="p-blok" id="cookies">
+        <h2><span class="p-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span>Cookies a odkazy jinam</h2>
+        <p>Web nenastavuje žádné cookies a nemá analytiku ani reklamu, proto tu není žádná lišta k odklikání. Nic se nenačítá z jiných serverů, ani písmo.</p>
+        <p>Odkazy na Facebook, Instagram, LinkedIn a Google jsou obyčejné odkazy. Ty služby se o vás dozví, až když na ně kliknete, a řídí se vlastními pravidly.</p>
+      </div>
 
-    <h2>5. Vaše práva</h2>
-    <p>Můžete chtít vidět svoje údaje, dostat jejich kopii (i v podobě, kterou si odnesete jinam), nechat je opravit nebo smazat, omezit jejich používání nebo vznést námitku. Napište na <a href="mailto:km-elektro@email.cz">km-elektro@email.cz</a>. Je to zdarma a odpovím do měsíce.</p>
-    <p>Smazání můžu odmítnout, když údaje musím uchovat podle zákona nebo je potřebuji jako doklad, třeba toho, co bylo domluveno (čl. 17 odst. 3 GDPR). Vždycky vám vysvětlím proč.</p>
-    <p>Stížnost můžete kdykoli podat u Úřadu pro ochranu osobních údajů na <a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>.</p>
+      <div class="p-blok" id="prava">
+        <h2><span class="p-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></span>Vaše práva</h2>
+        <p>Můžete chtít:</p>
+        <ul class="prava">
+          <li>vidět svoje údaje</li><li>dostat jejich kopii, i v podobě, kterou si odnesete jinam</li><li>nechat je opravit</li><li>nechat je smazat</li><li>omezit jejich používání</li><li>vznést námitku</li>
+        </ul>
+        <p>Napište na <a href="mailto:km-elektro@email.cz">km-elektro@email.cz</a>. Je to zdarma a odpovím do měsíce.</p>
+        <p>Smazání můžu odmítnout, když údaje musím uchovat podle zákona nebo je potřebuji jako doklad, třeba toho, co bylo domluveno (čl. 17 odst. 3 GDPR). Vždycky vám vysvětlím proč.</p>
+        <p>Stížnost můžete kdykoli podat u Úřadu pro ochranu osobních údajů na <a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>.</p>
+      </div>
+    </div>
   </div>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <div>© 2026 Jakub Kocman – KM-Elektro · elektroinstalace Litoměřicko</div>
+    <div>© 2026 Jakub Kocman – KM-Elektro · elektroinstalace Litoměřicko<br><small>IČO 23132345 · Malá strana 295, 411 72 Hoštka · zapsán v živnostenském rejstříku</small></div>
     <div><a href="ochrana-udaju.html">Ochrana osobních údajů</a></div>
     <div>Vyrobeno studiem <a href="https://bruncsoft.com" target="_blank" rel="noopener">Bruncsoft</a></div>
   </div>
