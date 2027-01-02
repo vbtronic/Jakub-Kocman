@@ -198,13 +198,6 @@ body.nav-open .nav li:nth-child(7){transition-delay:.36s}
   font-size:13.5px;font-weight:500;color:var(--ink);background:var(--bg);
   border:1px solid var(--line);padding:5px 12px;border-radius:999px;
 }
-.politics{
-  margin-top:26px;border-left:3px solid var(--green-500);background:var(--green-50);
-  padding:18px 22px;border-radius:0 var(--radius) var(--radius) 0;
-}
-.politics h4{font-size:15px;font-weight:700;margin-bottom:5px}
-.politics p{font-size:14.5px;color:var(--slate);margin:0}
-
 /* ---------- TIMELINE ---------- */
 .timeline{margin-top:44px;position:relative;padding-left:26px}
 .timeline::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
@@ -657,7 +650,7 @@ section{padding:104px 0}
 .prava{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;list-style:none;margin:12px 0 16px}
 .prava li{padding-left:26px;position:relative}
 .prava li::before{content:"✓";position:absolute;left:0;color:var(--green-600);font-weight:700}
-.p-blok a,.politics a{color:var(--green-700);text-decoration:underline;text-underline-offset:3px}
+.p-blok a,.about p a,#radni p a{color:var(--green-700);text-decoration:underline;text-underline-offset:3px}
 .p-blok a[href^="mailto"]{white-space:nowrap}
 footer small{font-size:13px}
 @media(max-width:900px){
@@ -678,3 +671,16 @@ footer small{font-size:13px}
 .ceny{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .ceny>span,.viz-sluzba .ceny>span{margin-top:0;white-space:nowrap}
 .viz-sluzba .ceny{margin-top:8px}
+
+/* ---------- PDF KE KNIZE A SEKCE RADNÍ ---------- */
+.pdf-odkazy{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pdf-odkazy small{font-size:13px;font-weight:500;opacity:.8}
+.radni-grid{display:grid;grid-template-columns:1fr auto;gap:64px;align-items:center}
+.radni-grid p{color:var(--slate);margin-bottom:16px;max-width:60ch}
+.radni-obal{width:280px;display:block;border-radius:6px;overflow:hidden;box-shadow:var(--stin-2);transition:.35s}
+.radni-obal:hover{transform:translateY(-6px)}
+.radni-obal img{width:100%;height:auto;display:block}
+@media(max-width:900px){
+  .radni-grid{grid-template-columns:1fr;gap:36px}
+  .radni-obal{width:210px}
+}
