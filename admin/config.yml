@@ -137,7 +137,7 @@ collections:
           - name: podnadpis
             label: Věta pod nadpisem
             widget: string
-            hint: 'Krátké shrnutí, např. „Sedm let na stavbách, v průmyslu i u projekce“.'
+            hint: 'Krátké shrnutí, např. „{let} let na stavbách“. Místo {let} se samo doplní, kolik let praxe máš.'
 
           - name: prace
             label: Zaměstnání

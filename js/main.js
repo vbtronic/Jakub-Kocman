@@ -1,3 +1,9 @@
+// roky praxe: od září 2018, každé 1. září přibude rok (stejně počítá scripts/build.mjs)
+{
+  const d = new Date(), let_ = d.getFullYear() - 2018 - (d.getMonth() < 8 ? 1 : 0);
+  document.querySelectorAll('.praxe').forEach(e => { e.textContent = let_; });
+}
+
 // mobilní menu
 const burger = document.getElementById('burger');
 const nav = document.getElementById('nav');

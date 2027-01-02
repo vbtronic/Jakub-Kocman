@@ -137,6 +137,12 @@ const karta = s => `      <div class="card">
 
 const karty = sluzby.map(karta).join('\n');
 
+// ------------------------------------------------------------- roky praxe
+// Jakub začal v září 2018, takže každé 1. září přibude rok. Přepočítá to Actions (build.yml, každý měsíc)
+// a na stránce pro jistotu i js/main.js, kdyby GitHub automatické spouštění vypnul.
+const dnes = new Date();
+const letPraxe = dnes.getFullYear() - 2018 - (dnes.getMonth() < 8 ? 1 : 0);
+
 // ------------------------------------------------------------ zkušenosti
 const zkusenosti = nactiYaml('zkusenosti.yml');
 const prace = zkusenosti.prace || [];
@@ -223,7 +229,9 @@ index = vloz(index, 'sluzby', karty, 'index.html');
 index = vloz(index, 'galerie', ukazkaShotu, 'index.html');
 index = vloz(index, 'prace', pozice, 'index.html');
 index = vloz(index, 'vzdelani', skoly, 'index.html');
-index = vlozInline(index, 'zkusenosti-uvod', esc(zkusenosti.podnadpis || ''), 'index.html');
+index = vlozInline(index, 'zkusenosti-uvod', esc(zkusenosti.podnadpis || '').replaceAll('{let}', `<span class="praxe">${letPraxe}</span>`), 'index.html');
+// Ve všech místech na stránce a v popisech pro vyhledávače a sdílení.
+index = index.replace(/(class="praxe">)\d+/g, `$1${letPraxe}`).replace(/\b\d+( let praxe)(?=[,."])/g, `${letPraxe}$1`);
 index = vlozInline(index, 'recenze', sekceRecenzi, 'index.html');
 index = nahradPocet(index);
 index = oznacVerze(index);

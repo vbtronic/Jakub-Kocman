@@ -1,4 +1,4 @@
-podnadpis: Sedm let na stavbách, v průmyslu i u projekce — v Česku i v Německu.
+podnadpis: "{let} let na stavbách, v průmyslu i u projekce — v Česku i v Německu."
 prace:
   - obdobi: 12/2025 – současnost
     firma: 2JCP a.s.
@@ -21,7 +21,7 @@ prace:
     popis: Zapojování motorů, realizace kabelových tras, umísťování kabelů.
   - obdobi: 2018 – 2021
     firma: Com-Pakt Energy a.s.
-    pozice: Elektro dělník
+    pozice: Elektro dělník, praxe při škole o prázdninách a víkendech
     popis: Umísťování kabelů, zapojování zásuvek a vypínačů, zemnicí trasy, celková
       rekonstrukce trafostanice.
 vzdelani:
